@@ -1,7 +1,7 @@
 # ⚡ Taí! — Downloader Universal de Mídias
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Vers%C3%A3o-0.0.2%20%7C%20Comp.%206--Fa%C3%ADsca-00F5FF?style=for-the-badge&logo=android&logoColor=black" alt="Versão Atual" />
+  <img src="https://img.shields.io/badge/Vers%C3%A3o-0.0.2%20%7C%20Comp.%2018--Quicksilver-00F5FF?style=for-the-badge&logo=android&logoColor=black" alt="Versão Atual" />
   <img src="https://img.shields.io/badge/Plataforma-Android%208.0%2B-brightgreen?style=for-the-badge&logo=android" alt="Plataforma" />
   <img src="https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose" alt="Jetpack Compose" />
   <img src="https://img.shields.io/badge/Licen%C3%A7a-MIT-yellow?style=for-the-badge" alt="Licença" />
@@ -36,6 +36,10 @@
 - 📂 **Organização e Galeria**:
   - Armazenamento físico automático em `Download/Tai/`.
   - Indexação instantânea no `MediaScanner` do Android para visualização imediata na Galeria e reprodutores.
+- ⚡ **Buffer em RAM com Gravação Automática em Disco (v0.0.2 | Comp. 18)**:
+  - Acumula o download na RAM e inicia a gravação automática em disco ao atingir **20%** do arquivo (para arquivos de até **2 GB**).
+  - Para arquivos maiores que **2 GB** (ou tamanho desconhecido), o buffer em RAM é travado no teto de **400 MB** antes de descarregar e continuar gravando direto no disco.
+  - Monitora a memória livre via `ActivityManager.MemoryInfo` e descarrega antecipadamente caso a RAM livre caia abaixo de **256 MB**.
 
 ---
 

@@ -1,10 +1,10 @@
 {
   "version": "0.0.2",
-  "comp": 17,
-  "tagName": "v0.0.2_Comp17",
-  "releaseName": "Taí! 0.0.2 | Comp. 17 - Quicksilver (Beta)",
-  "notes": "Adicionado suporte completo a Tema Claro (Light Mode) com botão no topo e paleta suave!",
-  "dexUrl": "https://github.com/Aleff959/Tai/releases/download/v0.0.2_Comp17/taicore.dex",
-  "apkUrl": "https://github.com/Aleff959/Tai/releases/download/v0.0.2_Comp17/Tai_0.0.2_Comp17.apk",
-  "apkName": "Tai_0.0.2_Comp17.apk"
+  "comp": 18,
+  "tagName": "v0.0.2_Comp18",
+  "releaseName": "Taí! 0.0.2 | Comp. 18 - Quicksilver (Beta)",
+  "notes": "Buffer em RAM no download (20% até 2 GB; teto de 400 MB acima de 2 GB) com gravação automática em disco e proteção contra falta de memória via ActivityManager.MemoryInfo.",
+  "dexUrl": "https://github.com/Aleff959/Tai/releases/download/v0.0.2_Comp18/taicore.dex",
+  "apkUrl": "https://github.com/Aleff959/Tai/releases/download/v0.0.2_Comp18/Tai_0.0.2_Comp18.apk",
+  "apkName": "Tai_0.0.2_Comp18.apk"
 }
