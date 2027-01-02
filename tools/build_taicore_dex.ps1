@@ -1,5 +1,5 @@
 param(
-    [string]$ProjectRoot = "C:\Users\Alpha\OneDrive\Documentos\Tai",
+    [string]$ProjectRoot = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path,
     [string]$D8Path = "C:\Users\Alpha\AppData\Local\Android\Sdk\build-tools\36.0.0\d8.bat"
 )
 

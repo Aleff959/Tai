@@ -42,11 +42,32 @@ class MediaExtractor(private val context: Context? = null) {
             cleanUrl.contains("tiktok.com", ignoreCase = true) -> extractTikTok(cleanUrl)
             cleanUrl.contains("twitter.com", ignoreCase = true) || cleanUrl.contains("x.com", ignoreCase = true) -> extractTwitter(cleanUrl)
             cleanUrl.contains("instagram.com", ignoreCase = true) -> extractInstagram(cleanUrl)
+            cleanUrl.contains("drive.google.com", ignoreCase = true) -> extractGoogleDrive(cleanUrl)
             else -> {
                 // Tenta extrair via motor genérico Cobalt
                 extractGeneric(cleanUrl)
             }
         }
+    }
+
+    private fun extractGoogleDrive(url: String): MediaItem {
+        val fileId = run {
+            val dMatcher = Pattern.compile("/d/([a-zA-Z0-9_-]+)").matcher(url)
+            if (dMatcher.find()) {
+                dMatcher.group(1)
+            } else {
+                val idMatcher = Pattern.compile("[?&]id=([a-zA-Z0-9_-]+)").matcher(url)
+                if (idMatcher.find()) idMatcher.group(1) else null
+            }
+        } ?: throw Exception("Não foi possível identificar o ID do arquivo do Google Drive.")
+
+        val directUrl = "https://drive.usercontent.google.com/download?id=$fileId&export=download&confirm=t"
+        return MediaItem(
+            type = MediaType.VIDEO,
+            videoUrl = directUrl,
+            title = "GoogleDrive_$fileId",
+            sourcePlatform = "GoogleDrive"
+        )
     }
 
     private suspend fun extractYouTube(url: String): MediaItem {

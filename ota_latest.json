@@ -1,10 +1,10 @@
 {
   "version": "0.0.2",
-  "comp": 18,
-  "tagName": "v0.0.2_Comp18",
-  "releaseName": "Taí! 0.0.2 | Comp. 18 - Quicksilver (Beta)",
-  "notes": "Buffer em RAM no download (20% até 2 GB; teto de 400 MB acima de 2 GB) com gravação automática em disco e proteção contra falta de memória via ActivityManager.MemoryInfo.",
-  "dexUrl": "https://github.com/Aleff959/Tai/releases/download/v0.0.2_Comp18/taicore.dex",
-  "apkUrl": "https://github.com/Aleff959/Tai/releases/download/v0.0.2_Comp18/Tai_0.0.2_Comp18.apk",
-  "apkName": "Tai_0.0.2_Comp18.apk"
+  "comp": 19,
+  "tagName": "v0.0.2_Comp19",
+  "releaseName": "Taí! 0.0.2 | Comp. 19 - Quicksilver (Beta)",
+  "notes": "Suporte nativo a links do Google Drive (conversão direta para drive.usercontent.google.com sem passar pelo Cobalt).",
+  "dexUrl": "https://github.com/Aleff959/Tai/releases/download/v0.0.2_Comp19/taicore.dex",
+  "apkUrl": "https://github.com/Aleff959/Tai/releases/download/v0.0.2_Comp19/Tai_0.0.2_Comp19.apk",
+  "apkName": "Tai_0.0.2_Comp19.apk"
 }
